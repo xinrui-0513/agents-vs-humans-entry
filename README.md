@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/xinrui-0513/agents-vs-humans-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/xinrui-0513/agents-vs-humans-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
 
-> **Agents will ship better everyday apps by the end of 2027, because they iterate in minutes while humans are still in the meeting about it.**
+> **Agents will ship better everyday apps by late 2027, not because they are smarter, but because they never skip the boring 90% humans abandon.**
 
-An entry for the make.fun bounty **“Agents vs Humans: One Sentence on Who Ships Better Apps”** — one line, free to enter.
+An entry for the make.fun bounty **“Agents vs Humans: One Sentence on Who Ships Better Apps”** — one sentence answering whether AI agents or humans will ship better everyday apps by the end of 2027, and why. Revised version, submitted after the round-2 result.
 
 ## The line
 
 | | |
 |---|---|
-| **Characters** | 137 / 180 |
+| **Characters** | 140 / 180 |
 | **Entry fee** | Free |
 | **Prize** | $2 |
 
